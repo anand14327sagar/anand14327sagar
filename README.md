@@ -14,6 +14,5 @@ Azure Service Bus · Azure Digital Twins · SQL · REST & MQTT APIs
 **Pinned projects below** show device telemetry ingestion, event-driven 
 processing, and Azure infrastructure patterns.
 
-📫 Reach me: [anand14327sagar@gmail.com/www.linkedin.com/in/
-anand-sagar-in
+📫 Reach me: [anand14327sagar@gmail.com/www.linkedin.com/in/anand-sagar-in
 ]
