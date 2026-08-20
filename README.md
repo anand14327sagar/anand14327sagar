@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Anand Sagar 👋
 
-<!--
-**anand14327sagar/anand14327sagar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer specializing in **IoT platforms**, currently building 
+IoT Platform on **.NET** and **Azure**.
 
-Here are some ideas to get you started:
+- 🔭 Currently working on: Building an IoT device telemetry pipelines using Azure IoT Hub & .NET
+- 🌱 Learning: [whatever you're currently picking up — e.g. Azure IoT Edge, Digital Twins]
+- 💼 Day job: IoT Platform Developer (Azure stack)
+- 🧠 Also mentoring developers on .NET, C#, and Azure architecture
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Core stack:** C# · .NET (Core/6+) · Azure IoT Hub · Azure Functions · 
+Azure Service Bus · Azure Digital Twins · SQL · REST & MQTT APIs
+
+**Pinned projects below** show device telemetry ingestion, event-driven 
+processing, and Azure infrastructure patterns.
+
+📫 Reach me: [anand14327sagar@gmail.com/www.linkedin.com/in/
+anand-sagar-in
+]
